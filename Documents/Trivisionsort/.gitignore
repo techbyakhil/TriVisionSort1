@@ -1,0 +1,30 @@
+# dependencies
+node_modules/
+
+# Python virtual environment
+venv/
+.venv/
+
+# build output
+dist/
+build/
+
+# environment files
+.env
+backend/.env
+
+# cache / logs
+__pycache__/
+*.pyc
+*.log
+
+# editor settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# optional
+coverage/
